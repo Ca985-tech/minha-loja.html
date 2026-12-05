@@ -18,8 +18,8 @@ body {
 }
 
 #icon {
-    width: 200px;
-    height: 200px;
+    width: 110px;
+    height: 110px;
     object-fit: cover;
     border-radius: 50%;
     border: 2px solid #f4a261;
@@ -160,4 +160,104 @@ body {
     padding: 20px;
     margin-top: 40px;
     font-size: 14px;
+}
+
+button.botao {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+.botao-secundario {
+    background-color: transparent;
+    border: 2px solid #7b2cbf;
+    margin-bottom: 8px;
+}
+
+.mochila {
+    margin-top: 12px;
+    font-weight: bold;
+    color: #ffd166 !important;
+}
+
+.voltar {
+    display: inline-block;
+    color: #e0aaff;
+    text-decoration: none;
+    margin-bottom: 20px;
+}
+
+.voltar:hover {
+    text-decoration: underline;
+}
+
+.detalhe {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    background-color: #1c1c28;
+    border: 1px solid #2e2e42;
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.detalhe img {
+    width: 300px;
+    max-width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.detalhe-info {
+    flex: 1;
+    min-width: 250px;
+    display: flex;
+    flex-direction: column;
+}
+
+.detalhe-info h2 {
+    border: none;
+    padding: 0;
+    margin: 12px 0 0;
+}
+
+.abas {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.aba {
+    background-color: #2e2e42;
+    color: #b8b8cc;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.aba.ativa {
+    background-color: #9d4edd;
+    color: #ffffff;
+}
+
+.conteudo-aba {
+    color: #a8a8bd;
+    line-height: 1.5;
+    min-height: 70px;
+}
+
+.escondido {
+    display: none;
+}
+
+.navegacao {
+    display: flex;
+    gap: 12px;
+    margin-top: auto;
+    padding-top: 20px;
 }
