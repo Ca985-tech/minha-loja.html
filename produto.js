@@ -1,4 +1,4 @@
-const pocoes = [
+const produtos = [
     {
         nome: "Foice das Sombras",
         raridade: "Lendário",
@@ -44,7 +44,7 @@ const pocoes = [
 let atual = Number(new URLSearchParams(window.location.search).get("id")) || 0;
 
 function mostrarProduto (){
-    const produto = pocoes [atual];
+    const produto = produtos [atual];
 
     document.getElementById ("produto-nome").textContent = produto.nome
     document.getElementById ("produto-raridade").textContent = produto.raridade
@@ -65,9 +65,9 @@ function trocarProduto(passo) {
     atual = atual + passo;
 
     if (atual<0){
-        atual = pocoes.length-1;
+        atual = produtos.length-1;
     } 
-    if (atual >= pocoes.length){
+    if (atual >= produtos.length){
         atual = 0
     }
 
