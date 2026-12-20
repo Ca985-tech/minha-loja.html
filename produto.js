@@ -41,19 +41,18 @@ const pocoes = [
     }
 ];
 
-let atual = Number (new URLSearchParams(window.location.search).get)("id") || 0;
+let atual = Number(new URLSearchParams(window.location.search).get("id")) || 0;
 
 function mostrarProduto (){
     const produto = pocoes [atual];
 
     document.getElementById ("produto-nome").textContent = produto.nome
     document.getElementById ("produto-raridade").textContent = produto.raridade
-    document.getElementById ("produto-classe").textContent = produto.classe
     document.getElementById ("produto-preco").textContent = produto.preco
-    document.getElementById ("produto-imagem").textContent = produto.imagem
-    document.getElementById ("produto-descricao").textContent = produto.descricao
-    document.getElementById ("produto-ingredientes").textContent = produto.ingredientes
-    document.getElementById ("produto-efeitos").textContent = produto.efeitos
+    document.getElementById ("produto-imagem").src = produto.imagem
+    document.getElementById ("descricao").textContent = produto.descricao
+    document.getElementById ("ingredientes").textContent = produto.ingredientes
+    document.getElementById ("efeitos").textContent = produto.efeitos
 
     const raridade = document.getElementById("produto-raridade");
 
@@ -66,9 +65,9 @@ function trocarProduto(passo) {
     atual = atual + passo;
 
     if (atual<0){
-        atual = produtos.length-1;
+        atual = pocoes.length-1;
     } 
-    if (atual >= produtos.length){
+    if (atual >= pocoes.length){
         atual = 0
     }
 
